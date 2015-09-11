@@ -1,2 +1,1 @@
-[back](medium)
 [home](home)
