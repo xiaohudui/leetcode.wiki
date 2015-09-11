@@ -1,1 +1,1 @@
-\# 1 Two Sum[Two Sum]
+[# 1 Two Sum](Two Sum)
