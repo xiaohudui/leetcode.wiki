@@ -1,0 +1,5 @@
+# leetcode刷题笔录
+
+* [easy](easy)
+* [medium](medium)
+* [hard](hard)
