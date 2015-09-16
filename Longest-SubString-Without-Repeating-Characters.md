@@ -56,4 +56,26 @@ public class Solution {
 }
 ```
 
+上面是在每个for循环都更新max，改进后只在遇到重复时更新max，**注意点：开始p为-1，以及i-p-1，即取两次重复之间，头尾都不能要
+
+```java
+public class Solution {
+    public int lengthOfLongestSubstring(String s) {
+        int max=0;
+        Map<Character,Integer> map = new HashMap<Character,Integer>();
+        int p=0;
+        for(int i=0;i<s.length();i++){
+            if(map.containsKey(s.charAt(i)) && map.get(s.charAt(i))>p){
+                max = max>i-p-1?max:i-p-1;
+                p = map.get(s.charAt(i));
+                map.put(s.charAt(i), i);
+            }else{
+                map.put(s.charAt(i),i);
+            }
+        }
+        max = max>s.length()-p?max:s.length()-p;
+        return max;
+    }
+}
+```
 ### [back](medium)
