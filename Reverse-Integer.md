@@ -1,6 +1,8 @@
 ## Reverse Integer
 **mod , Integer digit , Spoiler**
 
+[代码](https://github.com/xiaohudui/leetcode/blob/master/leetcode/src/easy/PalindromeNumber.java)
+
 Note: what if the number is the numbers below, or is it possible that the result is overflow? 
 > +0,-0,100,001,-100,Integer.MIN_VALUE,INTEGER.MAX_VALUE, 
 
