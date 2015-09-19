@@ -4,4 +4,6 @@
 
 [# 8 String to Integer](String to Integer)
 
+[# 9 Palindrome Number](Palindrome Number)
+
 ### [back](home)
