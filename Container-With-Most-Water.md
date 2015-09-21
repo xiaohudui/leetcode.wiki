@@ -7,10 +7,15 @@
 Note: You may not slant the container.
 
 ### Solution
+Time O(N)
+
+Space constant
+
 Naive solution: two cycle, traversal all possible cases. Time Exceed
 
 #### Two Pointer
 Two pointer: find all the possible max value. Key problem: find the initial case, and the possible optimize cases.
+
 dp: find the relationship between adjacent element.
 
 ```java
