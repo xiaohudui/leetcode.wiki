@@ -1,6 +1,8 @@
 ## Longest Common Prefix
 **Simplify Code**
 
+[ACCode](https://github.com/xiaohudui/leetcode/blob/master/leetcode/src/easy/LongestCommonPrefix.java)
+
 ### Question
 >Write a function to find the longest common prefix string amongst an array of strings.
 
