@@ -1,0 +1,35 @@
+## Container With Most Water
+**Two Pointer**
+
+### Question
+>Given n non-negative integers a1, a2, ..., an, where each represents a point at coordinate (i, ai). n vertical lines are drawn such that the two endpoints of line i is at (i, ai) and (i, 0). Find two lines, which together with x-axis forms a container, such that the container contains the most water.
+
+Note: You may not slant the container.
+
+### Solution
+Naive solution: two cycle, traversal all possible cases. Time Exceed
+
+#### Two Pointer
+Two pointer: find all the possible max value. Key problem: find the initial case, and the possible optimize cases.
+dp: find the relationship between adjacent element.
+
+```java
+public class Solution {
+    public int maxArea(int[] height) {
+    	int max=0;
+    	int l=0;
+    	int r=height.length-1;
+    	while(r>l){
+        	max= Math.max(max, Math.min(height[l], height[r])*(r-l));
+        	if(height[l]<height[r]){
+        		l++;
+        	}else{
+        		r--;
+        	}
+		}
+        return max;
+    }
+}
+```
+
+### [back](medium)
