@@ -6,7 +6,8 @@ Given a binary tree, find its maximum depth.
 
 The maximum depth is the number of nodes along the longest path from the root node down to the farthest leaf node.
 
-### Solution
+### Solutions
+#### Not Recursive
 Level order traversal,until to the last one.
 ```python
 import Queue
@@ -39,5 +40,16 @@ class Solution(object):
                 next = 0
         return level
 ```
-
+### Recursive
+```python
+class Solution(object):
+    def maxDepth(self, root):
+        """
+        :type root: TreeNode
+        :rtype: int
+        """
+        if root == None :
+            return 0
+        return max(self.maxDepth(root.left),self.maxDepth(root.right))+1
+```
 ### [back](easy)
