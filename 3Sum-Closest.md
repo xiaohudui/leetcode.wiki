@@ -17,7 +17,30 @@ Time O(N*N)
 Space constant
 
 ```python
-
+class Solution(object):
+    def threeSumClosest(self, nums, target):
+        """
+        :type nums: List[int]
+        :type target: int
+        :rtype: int
+        """
+        if len(nums)<3:
+            return 0
+        nums.sort()
+        diff = target - (nums[0]+nums[1]+nums[2])
+        for i in range(len(nums)-2):
+            l = i + 1 
+            r = len(nums) - 1
+            while l < r :
+                currDiff = target - nums[i] -nums[l] -nums[r]
+                diff = diff if abs(diff) < abs(currDiff) else currDiff
+                if nums[l] + nums[r] <target - nums[i]:
+                    l += 1
+                elif nums[l] + nums[r] > target - nums[i]:
+                    r -=1
+                else:
+                    return target
+        return target - diff 
 ```
 
 ### [back](medium)
