@@ -45,7 +45,7 @@ class Solution(object):
             for i in range(length):
                 self.helper(digits,index+1,lst,strs,str+strs[int(digits[index])][i])
 ```
-#### Double List
+#### Auxiliary List
 Auxiliary list used to add new character for each element already in list.
 ```python
 class Solution(object):
