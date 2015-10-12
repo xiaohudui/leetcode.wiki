@@ -14,6 +14,8 @@
 
 [# 111 Minimum Depth of Binary Tree](Minimum Depth of Binary Tree)
 
+[#237 Delete Node in a Linked List](Delete Node in a Linked List)
+
 [# 258 Add Digits](Add Digits)
 
 ### [back](home)
