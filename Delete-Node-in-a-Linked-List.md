@@ -4,7 +4,8 @@ Write a function to delete a node (except the tail) in a singly linked list, giv
 
 Supposed the linked list is 1 -> 2 -> 3 -> 4 and you are given the third node with value 3, the linked list should become 1 -> 2 -> 4 after calling your function.
 
-### Solution
+### Solutions
+#### Forward one by one, delete the tail
 Only know the previous node can we delete current node. Now we only know the current node, we cant't delete it, but we can change the node value.
 
 ```python
@@ -25,5 +26,17 @@ class Solution(object):
         pre.val = cur.val
         pre.next = None
 ``` 
+
+#### Forward next, delete next
+```python
+class Solution(object):
+    def deleteNode(self, node):
+        """
+        :type node: ListNode
+        :rtype: void Do not return anything, modify node in-place instead.
+        """
+        node.val = node.next.val
+        node.next = node.next.next
+```
 
 ### [back](easy)
