@@ -10,6 +10,8 @@
 
 [# 14 Longest Common Prefix](Longest Common Prefix)
 
+[# 100 Same Tree](Same Tree)
+
 [# 104 Maximum Depth of Binary Tree](Maximum Depth of Binary Tree)
 
 [# 111 Minimum Depth of Binary Tree](Minimum Depth of Binary Tree)
