@@ -15,6 +15,8 @@ to
 9   6 3   1  
 
 ### Solution 
+Recursive, switch left and right then return root until root == None or root.left == None and root.right== None.  
+
 ```python
 class Solution(object):
     def invertTree(self, root):
