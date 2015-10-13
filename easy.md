@@ -20,6 +20,8 @@
 
 [# 258 Add Digits](Add Digits)
 
+[# 283 Move Zeroes](Move Zeroes)
+
 [# 292 Nim Game](Nim Game)
 
 ### [back](home)
