@@ -30,4 +30,4 @@ class Solution(object):
         return n % 4 !=0
 ```
 
-### [back](eazy)
+### [back](easy)
