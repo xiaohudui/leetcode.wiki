@@ -20,4 +20,6 @@
 
 [# 258 Add Digits](Add Digits)
 
+[# 292 Nim Game](Nim Game)
+
 ### [back](home)
