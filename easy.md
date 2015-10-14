@@ -18,6 +18,8 @@
 
 [# 191 Number of 1 Bits](Number of 1 Bits)
 
+[# 217 Contains Duplicate](Contains Duplicate)
+
 [# 226 Invert Binary Tree](Invert Binary Tree)
 
 [# 235 Lowest Common Ancestor of a Binary Search Tree](Lowest Common Ancestor of a Binary Search Tree)
