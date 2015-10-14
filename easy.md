@@ -16,6 +16,8 @@
 
 [# 111 Minimum Depth of Binary Tree](Minimum Depth of Binary Tree)
 
+[# 191 Number of 1 Bits](Number of 1 Bits)
+
 [# 226 Invert Binary Tree](Invert Binary Tree)
 
 [# 235 Lowest Common Ancestor of a Binary Search Tree](Lowest Common Ancestor of a Binary Search Tree)
