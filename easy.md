@@ -16,6 +16,8 @@
 
 [# 111 Minimum Depth of Binary Tree](Minimum Depth of Binary Tree)
 
+[# 169 Majority Element](Majority Element)
+
 [# 171 Excel Sheet Column Number](Excel Sheet Column Number)
 
 [# 191 Number of 1 Bits](Number of 1 Bits)
