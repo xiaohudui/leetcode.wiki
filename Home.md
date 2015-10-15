@@ -3,3 +3,4 @@
 * [easy](easy)
 * [medium](medium)
 * [hard](hard)
+* [shell](shell)
