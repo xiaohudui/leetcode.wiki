@@ -36,3 +36,5 @@ will report **You can't specify target table 'Person' for update in FROM clause.
 ```sql
 delete from Person where Id not in (select * from (select min(Id) from Person p group by Email) t);
 ```
+
+### [back](Database)
