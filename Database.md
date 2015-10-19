@@ -1,6 +1,8 @@
 ## Database
 [#107 Rising Temperature](Rising Temperature)
 
+[#184 Department Highest Salary](Department Highest Salary)
+
 [#185 Department Top Three Salaries](Department Top Three Salaries)
 
 [#196 Delete Duplicate Emails](Delete Duplicate Emails)
