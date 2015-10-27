@@ -1,6 +1,8 @@
 ## Database
 [#107 Rising Temperature](Rising Temperature)
 
+[#178 Rank Scores](Rank Scores)
+
 [# 180 Consecutive Numbers](Consecutive Numbers)
 
 [#181 Employees Earning More Than Their Managers](Employees Earning More Than Their Managers)
