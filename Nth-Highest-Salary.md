@@ -22,3 +22,5 @@ return (select distinct(p.Salary) from Employee p where (select count(distinct(S
 end $
 delimiter ;
 ```
+
+### [back](Database)
