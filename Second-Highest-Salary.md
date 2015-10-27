@@ -21,7 +21,7 @@ select max(Salary) as SecondHighestSalary from Employee e where (select count(di
 ```
 
 #### limit
-Limit m,n means from (m+1) to n
+Limit m,n means from (m+1) to m+n
 ```sql
 SELECT (SELECT distinct(Salary) FROM Employee ORDER BY Salary DESC LIMIT 1,1);
 ```
