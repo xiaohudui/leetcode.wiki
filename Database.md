@@ -1,6 +1,8 @@
 ## Database
 [#107 Rising Temperature](Rising Temperature)
 
+[#176 Second Highest Salary](Second Highest Salary)
+
 [#177 Nth Highest Salary](Nth Highest Salary)
 
 [#178 Rank Scores](Rank Scores)
