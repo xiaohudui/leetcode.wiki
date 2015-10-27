@@ -1,6 +1,8 @@
 ## Database
 [#107 Rising Temperature](Rising Temperature)
 
+[#175 Combine Two Tables](Combine Two Tables)
+
 [#176 Second Highest Salary](Second Highest Salary)
 
 [#177 Nth Highest Salary](Nth Highest Salary)
